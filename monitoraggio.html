@@ -1,0 +1,287 @@
+<DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vulcani - Archivio Eruzioni</title>
+    
+    <link rel="stylesheet" href="style1.css">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="nav-logo">
+            Archivio eruzioni: vulcani attivi Italiani
+        </div>
+
+        <nav class="nav-menu">
+            <a href="index.html" class="nav-link">Home</a>
+            <a href="vulcani.html" class="nav-link">Vulcani</a>
+            <a href="monitoraggio.html" class="nav-link active">Monitoraggio</a>
+        </nav>
+
+        <div class="nav-actions">
+            <a href="info.html" class="btn-info">Info</a>
+        </div>
+    </header>
+
+    <main class="main-content">
+    
+    <div class="content-container">
+        <h1 class="main-title">Monitoraggio</h1>
+        <p class="subtitle">DATI AGGIORNATI IN TEMPO REALE - FONTE INGV</p>
+
+        <div class="status-container">
+            <div class="status-item">
+                <div class="color-box green"></div>
+                <span>Verde - nessuna attività</span>
+            </div>
+            <div class="status-item">
+                <div class="color-box yellow"></div>
+                <span>Giallo - attività ordinaria</span>
+            </div>
+            <div class="status-item">
+                <div class="color-box orange"></div>
+                <span>Arancio - attività elevata</span>
+            </div>
+            <div class="status-item">
+                <div class="color-box red"></div>
+                <span>Rosso - eruzione in corso</span>
+            </div>
+        </div>
+
+        <div class="dashboard-container">
+
+            <div class="grid-row">
+                <div class="volcano-card">
+                    <div class="status allerta-rossa">Allerta Rossa</div>
+                    <div class="name">Etna</div>
+                    <div class="location">Sicilia</div>
+                    <div class="description">Eruzione effusiva in corso dal cratere di Sud-Est. Colata lavica verso Valle del Bove.</div>
+                </div>
+                
+                <div class="volcano-card">
+                    <div class="status allerta-gialla">Allerta Gialla</div>
+                    <div class="name">Vesuvio</div>
+                    <div class="location">Campanya</div>
+                    <div class="description">Sismicità bassa ma presente. Monitoraggio continuo attivo. Nessuna variazione recente.</div>
+                </div>
+                
+                <div class="volcano-card">
+                    <div class="status allerta-arancione">Alleta Arancione</div>
+                    <div class="name">Stromboli</div>
+                    <div class="location">Sicilia</div>
+                    <div class="description">Esplosioni stromboliane frequenti. Attività superiore alla norma nelle ultime 48 ore.</div>
+                </div>
+            </div>
+
+            <hr class="row-divider">
+
+            <div class="grid-row">
+                <div class="volcano-card">
+                    <div class="status allerta-verde">Allerta Verde</div>
+                    <div class="name">Vulcano</div>
+                    <div class="location">Sicilia</div>
+                    <div class="description">Fumarole nella norma. Nessuna variazione di temperatura o emissioni anomale segnalate.</div>
+                </div>
+                
+                <div class="volcano-card">
+                    <div class="status allerta-verde">Allerta Verde</div>
+                    <div class="name">Ischia</div>
+                    <div class="location">Campanya</div>
+                    <div class="description">Nessuna anomalia rilevata. Attività idrotermale nella norma. Situazione stabile.</div>
+                </div>
+                
+                <div class="volcano-card">
+                    <div class="status allerta-gialla">Allerta Gialla</div>
+                    <div class="name">Campi Flegrei</div>
+                    <div class="location">Campanya</div>
+                    <div class="description">Bradisismo in corso. Sollevamento del suolo di +2 cm nell'ultimo mese. Sciami sismici.</div>
+                </div>
+            </div>
+
+            <hr class="row-divider">
+
+            <div class="grid-row">
+                <div class="volcano-card">
+                    <div class="status allerta-verde">Allerta Verde</div>
+                    <div class="name">Pantelleria</div>
+                    <div class="location">Sicilia</div>
+                    <div class="description">Eruzione effusiva in corso dal cratere di Sud-Est. Colata lavica verso Valle del Bove.</div>
+                </div>
+                
+                <div class="volcano-card">
+                    <div class="status allerta-verde">Allerta Verde</div>
+                    <div class="name">Lipari</div>
+                    <div class="location">Sicilia</div>
+                    <div class="description">Sismicità bassa ma presente. Monitoraggio continuo attivo. Nessuna variazione recente.</div>
+                </div>
+                
+                <div class="volcano-card">
+                    <div class="status allerta-verde">Allerta Verde</div>
+                    <div class="name">Panarea</div>
+                    <div class="location">Sicilia</div>
+                    <div class="description">Esplosioni stromboliane frequenti. Attività superiore alla norma nelle ultime 48 ore.</div>
+                </div>
+            </div>
+
+            <hr class="row-divider">
+
+            <div class="grid-row">
+                <div class="volcano-card">
+                    <div class="status allerta-verde">Allerta Verde</div>
+                    <div class="name">Colli Albani</div>
+                    <div class="location">Lazio</div>
+                    <div class="description">Fumarole nella norma. Nessuna variazione di temperatura o emissioni anomale segnalate.</div>
+                </div>
+                
+                <div class="volcano-card">
+                    <div class="status allerta-gialla">Allerta Gialla</div>
+                    <div class="name">Isola Ferdinandea</div>
+                    <div class="location">Sicilia</div>
+                    <div class="description">Nessuna anomalia rilevata. Attività idrotermale nella norma. Situazione stabile.</div>
+                </div>
+                
+                <div class="volcano-card">
+                    <div class="status allerta-gialla">Allerta Gialla</div>
+                    <div class="name">Monte Marsili</div>
+                    <div class="location">Mar Tirreno</div>
+                    <div class="description">Bradisismo in corso. Sollevamento del suolo di +2 cm nell'ultimo mese. Sciami sismici.</div>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="summary-container">
+            <h1 class="summary-title">RIEPILOGO VULCANI</h1>
+            <hr class="underline">
+            
+            <table>
+                <thead>
+                    <tr>
+                        <th>VULCANO</th>
+                        <th>REGIONE</th>
+                        <th>STATO</th>
+                        <th class="arrow-column"></th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Etna</td>
+                        <td>Sicilia</td>
+                        <td><span class="status-tag status-rosso">Rosso</span></td>
+                        <td class="arrow-column"><a href="etna.html" class="arrow-icon">→</a></td>
+                    </tr>
+                    <tr>
+                        <td>Vesuvio</td>
+                        <td>Campanya</td>
+                        <td><span class="status-tag status-giallo">Giallo</span></td>
+                        <td class="arrow-column"><a href="vesuvio.html" class="arrow-icon">→</a></td>
+                    </tr>
+                    <tr>
+                        <td>Stromboli</td>
+                        <td>Sicilia</td>
+                        <td><span class="status-tag status-arancio">Arancio</span></td>
+                        <td class="arrow-column"><a href="stromboli.html" class="arrow-icon">→</a></td>
+                    </tr>
+                    <tr>
+                        <td>Vulcano</td>
+                        <td>Sicilia</td>
+                        <td><span class="status-tag status-verde">Verde</span></td>
+                        <td class="arrow-column"><a href="vulcano.html" class="arrow-icon">→</a></td>
+                    </tr>
+                    <tr>
+                        <td>Ischia</td>
+                        <td>Campanya</td>
+                        <td><span class="status-tag status-verde">Verde</span></td>
+                        <td class="arrow-column"><a href="ischia.html" class="arrow-icon">→</a></td>
+                    </tr>
+                    <tr>
+                        <td>Campi flegrei</td>
+                        <td>Campanya</td>
+                        <td><span class="status-tag status-rosso">Rosso</span></td>
+                        <td class="arrow-column"><a href="campi-flegrei.html" class="arrow-icon">→</a></td>
+                    </tr>
+                    <tr>
+                        <td>Lipari</td>
+                        <td>Sicilia</td>
+                        <td><span class="status-tag status-verde">Verde</span></td>
+                        <td class="arrow-column"><a href="lipari.html" class="arrow-icon">→</a></td>
+                    </tr>
+                    <tr>
+                        <td>Pantelleria</td>
+                        <td>Campanya</td>
+                        <td><span class="status-tag status-verde">Verde</span></td>
+                        <td class="arrow-column"><a href="pantelleria.html" class="arrow-icon">→</a></td>
+                    </tr>
+                    <tr>
+                        <td>Panarea</td>
+                        <td>Sicilia</td>
+                        <td><span class="status-tag status-verde">Verde</span></td>
+                        <td class="arrow-column"><a href="panarea.html" class="arrow-icon">→</a></td>
+                    </tr>
+                    <tr>
+                        <td>Colli albani</td>
+                        <td>Lazio</td>
+                        <td><span class="status-tag status-verde">Verde</span></td>
+                        <td class="arrow-column"><a href="colli-albani.html" class="arrow-icon">→</a></td>
+                    </tr>
+                    <tr>
+                        <td>Isola ferdinandea</td>
+                        <td>Sicilia</td>
+                        <td><span class="status-tag status-giallo">Giallo</span></td>
+                        <td class="arrow-column"><a href="isola ferdinandea.html" class="arrow-icon">→</a></td>
+                    </tr>
+                    <tr>
+                        <td>Monte Marsili</td>
+                        <td>Mar Tirreno</td>
+                        <td><span class="status-tag status-giallo">Giallo</span></td>
+                        <td class="arrow-column"><a href="monte-marsili.html" class="arrow-icon">→</a></td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </main>
+    <footer class="custom-footer">
+        
+        <div class="footer-brand">
+            <h2>Archivio eruzioni: vulcani attivi Italiani</h2>
+        </div>
+
+        <div class="footer-nav">
+            <h3>Introduzione</h3>
+            <ul class="footer-links">
+                <li><a href="#">Explore</a></li>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">Vulcani</a></li>
+                <li><a href="#">Monitoraggio</a></li>
+                <li><a href="#">Info</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-socials">
+            <h3>Follow Us</h3>
+            <div class="social-icons-container">
+                <a href="#" class="social-icon" aria-label="Facebook">
+                    <i class="fab fa-facebook-f"></i>
+                </a>
+                <a href="#" class="social-icon" aria-label="RSS">
+                    <i class="fas fa-rss"></i>
+                </a>
+                <a href="#" class="social-icon" aria-label="TikTok">
+                    <i class="fab fa-tiktok"></i>
+                </a>
+            </div>
+        </div>
+
+    </footer>
+
+
+</body>
+</html>

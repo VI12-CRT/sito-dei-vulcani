@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vulcani - Archivio Eruzioni</title>
+    
+    <link rel="stylesheet" href="style1.css">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="nav-logo">
+            Archivio eruzioni: vulcani attivi Italiani
+        </div>
+
+        <nav class="nav-menu">
+            <a href="index.html" class="nav-link">Home</a>
+            <a href="vulcani.html" class="nav-link">Vulcani</a>
+            <a href="monitoraggio.html" class="nav-link">Monitoraggio</a>
+   
+        </nav>
+
+        <div class="nav-actions">
+            <a href="info.html" class="btn-info">Info</a>
+        </div>
+    </header>
+
+  <main class="main-content">
+    
+    <div class="content-container">
+      <div class="header-group">
+        <h1 class="info-title">Info</h1>
+        <span class="info-label">Sul sito</span>
+      </div>
+
+      <p class="info-desc">
+        Tutto quello che ti serve sapere su come abbiamo raccolto i dati, 
+        le fonti che usiamo e le risposte alle domande più frequenti sui 
+        vulcani italiani
+      </p>
+    </div>
+
+    <section class="explore-section">
+      <h2 class="section-badge-title">Esplora il sito</h2>
+      
+      <div class="explore-list">
+        
+        <a href="vulcani.html" class="explore-item">
+          <div class="explore-left">
+            <div class="icon-pill">☰</div>
+            <span class="item-name">Lista vulcani</span>
+          </div>
+          <div class="explore-right">
+            <span class="item-detail">12 vulcani italiani</span>
+            <span class="item-arrow">⟶</span>
+          </div>
+        </a>
+
+        <a href="monitoraggio.html" class="explore-item">
+          <div class="explore-left">
+            <div class="icon-pill">🖥️</div>
+            <span class="item-name">Monitoraggio</span>
+          </div>
+          <div class="explore-right">
+            <span class="item-detail">Stato allerte in tempo reale</span>
+            <span class="item-arrow">⟶</span>
+          </div>
+        </a>
+
+       
+
+      </div>
+    </section>
+
+    <section class="sources-section">
+      <h2 class="section-badge-title">Fonti e dati</h2>
+
+      <div class="sources-list">
+
+        <div class="source-item">
+          <div class="icon-pill-square">🌋</div>
+          <div class="source-content">
+            <h3 class="source-name">INGV</h3>
+            <p class="source-text">Istituto Nazionale di Geofisica e Vulcanologia — fonte principale per dati di monitoraggio, sismicità e allerte.</p>
+            <a href="https://ingv.it" target="_blank" class="source-link">ingv.it</a>
+          </div>
+        </div>
+
+        <div class="source-item">
+          <div class="icon-pill-square"></div>
+          <div class="source-content">
+            <h3 class="source-name">Protezione Civile</h3>
+            <p class="source-text">Lista ufficiale dei vulcani quiescenti italiani e livelli di allerta nazionali.</p>
+            <a href="https://protezionecivile.gov.it" target="_blank" class="source-link">protezionecivile.gov.it</a>
+          </div>
+        </div>
+
+        <div class="source-item">
+          <div class="icon-pill-square">📖</div>
+          <div class="source-content">
+            <h3 class="source-name">Wikipedia</h3>
+            <p class="source-text">Dati storici, eruzioni, altitudini e descrizioni geografiche di ciascun vulcano.</p>
+            <a href="https://wikipedia.org" target="_blank" class="source-link">wikipedia.org</a>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <section class="faq-section">
+      <h2 class="section-badge-title">Somande frequenti</h2>
+
+      <div class="faq-list">
+
+        <div class="faq-item">
+          <div class="faq-icon-box">
+            <svg viewBox="0 0 24 24">
+              <path d="M20 2H4c-1.1 0-1.99.9-1.99 2L2 22l4-4h14c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2zm-7 12h-2v-2h2v2zm0-4h-2V7h2v3z"/>
+            </svg>
+          </div>
+          <div class="faq-content">
+            <h3 class="faq-question">Quanti vulcani attivi ci sono in Italia?</h3>
+            <p class="faq-text">In Italia ci sono 2 vulcani attivi (Etna e Stromboli) e 9 quiescenti. Il sito ne monitora 12 in totale, inclusi i vulcani sottomarini.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-icon-box">
+            <svg viewBox="0 0 24 24">
+              <path d="M20 2H4c-1.1 0-1.99.9-1.99 2L2 22l4-4h14c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2zm-7 12h-2v-2h2v2zm0-4h-2V7h2v3z"/>
+            </svg>
+          </div>
+          <div class="faq-content">
+            <h3 class="faq-question">Cosa significa vulcano quiescente?</h3>
+            <p class="faq-text">Un vulcano quiescente è temporaneamente inattivo ma non estinto. Può tornare in attività in qualsiasi momento ed è costantemente monitorato.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-icon-box">
+            <svg viewBox="0 0 24 24">
+              <path d="M20 2H4c-1.1 0-1.99.9-1.99 2L2 22l4-4h14c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2zm-7 12h-2v-2h2v2zm0-4h-2V7h2v3z"/>
+            </svg>
+          </div>
+          <div class="faq-content">
+            <h3 class="faq-question">Da dove vengono i dati di monitoraggio?</h3>
+            <p class="faq-text">I dati provengono dall'INGV, che gestisce una rete di sensori sismici, GPS e termici su tutti i principali vulcani italiani.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-icon-box">
+            <svg viewBox="0 0 24 24">
+              <path d="M20 2H4c-1.1 0-1.99.9-1.99 2L2 22l4-4h14c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2zm-7 12h-2v-2h2v2zm0-4h-2V7h2v3z"/>
+            </svg>
+          </div>
+          <div class="faq-content">
+            <h3 class="faq-question">Cosa significa allerta rossa?</h3>
+            <p class="faq-text">Allerta rossa indica un'eruzione in corso o imminente. È il livello più alto del sistema a 4 colori usato dall'INGV e dalla Protezione Civile.</p>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+<footer class="custom-footer">
+        
+        <div class="footer-brand">
+            <h2>Archivio eruzioni: vulcani attivi Italiani</h2>
+        </div>
+
+        <div class="footer-nav">
+            <h3>Introduzione</h3>
+            <ul class="footer-links">
+                <li><a href="#">Explore</a></li>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">Vulcani</a></li>
+                <li><a href="#">Monitoraggio</a></li>
+                <li><a href="#">Info</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-socials">
+            <h3>Follow Us</h3>
+            <div class="social-icons-container">
+                <a href="#" class="social-icon" aria-label="Facebook">
+                    <i class="fab fa-facebook-f"></i>
+                </a>
+                <a href="#" class="social-icon" aria-label="RSS">
+                    <i class="fas fa-rss"></i>
+                </a>
+                <a href="#" class="social-icon" aria-label="TikTok">
+                    <i class="fab fa-tiktok"></i>
+                </a>
+            </div>
+        </div>
+
+    </footer>
+
+
+</body>
+</html>

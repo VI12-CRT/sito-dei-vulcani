@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vulcani - Archivio Eruzioni</title>
+    
+    <link rel="stylesheet" href="style1.css">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="nav-logo">
+            Archivio eruzioni: vulcani attivi Italiani
+        </div>
+
+        <nav class="nav-menu">
+            <a href="index.html" class="nav-link">Home</a>
+            <a href="vulcani.html" class="nav-link active">Vulcani</a>
+            <a href="monitoraggio.html" class="nav-link">Monitoraggio</a>
+        </nav>
+
+        <div class="nav-actions">
+            <a href="info.html" class="btn-info">Info</a>
+        </div>
+    </header>
+
+    <section class="hero-section">
+        <h1 class="main-title">Vulcani</h1>
+        <p class="subtitle">Attività in Italia</p>
+
+        <div class="controls-container">
+            <div class="search-container">
+                <span class="search-icon"></span>
+                <input type="text" class="search-input" placeholder="Cerca vulcano...">
+            </div>
+
+            <div class="filter-container">
+                <button class="filter-btn btn-tutti">Tutti</button>
+                <button class="filter-btn btn-attivi">Attivi</button>
+                <button class="filter-btn btn-quiescente">Quiescente</button>
+            </div>
+        </div>
+    </section>
+
+    <div class="container">
+        
+        <hr class="section-divider">
+
+        <section class="volcano-grid">
+            
+            <article class="volcano-card">
+                <div class="image-wrapper">
+                    <img src="immagini/FOTO 1.jpg" alt="Etna">
+                </div>
+                <div class="card-content">
+                    <h2 class="volcano-name">ETNA</h2>
+                    <span class="volcano-region">Sicilia</span>
+                    <p class="volcano-description">
+                        Il vulcano attivo più alto d'Europa, è molto attivo con frequenti eruzioni.
+                    </p>
+                    <a href="etna.html" class="btn-discover">Scopri <span class="arrow">&rarr;</span></a>
+                </div>
+            </article>
+
+            <article class="volcano-card border-left">
+                <div class="image-wrapper">
+                    <img src="immagini/104131038-2d343368-a9a2-4447-a932-9940990e5f27.jpg" alt="Vesuvio">
+                </div>
+                <div class="card-content">
+                    <h2 class="volcano-name">VESUVIO</h2>
+                    <span class="volcano-region">Campania</span>
+                    <p class="volcano-description">
+                        Vicino Napoli, è un vulcano esplosivo e considerato tra i più pericolosi al mondo.
+                    </p>
+                    <a href="vesuvio.html" class="btn-discover">Scopri <span class="arrow">&rarr;</span></a>
+                </div>
+            </article>
+
+            <article class="volcano-card border-left">
+                <div class="image-wrapper">
+                    <img src="immagini/stromboli.jpg" alt="Stromboli">
+                </div>
+                <div class="card-content">
+                    <h2 class="volcano-name">STROMBOLI</h2>
+                    <span class="volcano-region">Sicilia</span>
+                    <p class="volcano-description">
+                        Nelle Isole Eolie, è noto per le sue esplosioni chiamate "esplosioni stromboliane".
+                    </p>
+                    <a href="stromboli.html" class="btn-discover">Scopri <span class="arrow">&rarr;</span></a>
+                </div>
+            </article>
+
+        </section>
+
+        <hr class="section-divider">
+
+        <section class="volcano-grid">
+            
+            <article class="volcano-card">
+                <div class="image-wrapper">
+                    <img src="immagini/image_750x_5ffdd082d395a.jpg" alt="Ischia">
+                </div>
+                <div class="card-content">
+                    <h2 class="volcano-name">ISCHIA</h2>
+                    <span class="volcano-region">Campania</span>
+                    <p class="volcano-description">
+                        Isola vulcanica nel golfo di Napoli, con vulcanismo quiescente.
+                    </p>
+                    <a href="ischia.html" class="btn-discover">Scopri <span class="arrow">&rarr;</span></a>
+                </div>
+            </article>
+
+            <article class="volcano-card border-left">
+                <div class="image-wrapper">
+                    <img src="immagini/Vulcano-DJI_20250705200253_0802_D-1920x1280.webp" alt="Vulcano">
+                </div>
+                <div class="card-content">
+                    <h2 class="volcano-name">VULCANO</h2>
+                    <span class="volcano-region">Sicilia</span>
+                    <p class="volcano-description">
+                        Isola delle Isole Eolie, con vulcanismo attivo ma in fase di quiescenza.
+                    </p>
+                    <a href="vulcano.html" class="btn-discover">Scopri <span class="arrow">&rarr;</span></a>
+                </div>
+            </article>
+
+            <article class="volcano-card border-left">
+                <div class="image-wrapper">
+                    <img src="immagini/fig_06.jpg" alt="Campi Flegrei">
+                </div>
+                <div class="card-content">
+                    <h2 class="volcano-name">CAMPI FLEGREI</h2>
+                    <span class="volcano-region">Campania</span>
+                    <p class="volcano-description">
+                        Grande area vulcanica vicino Napoli, caratterizzata da fenomeni di bradisismo.
+                    </p>
+                    <a href="campi-flegrei.html" class="btn-discover">Scopri <span class="arrow">&rarr;</span></a>
+                </div>
+            </article>
+
+        </section>
+
+        <hr class="section-divider">
+
+        <div class="footer-action">
+            <a href="vulcani2.html" class="btn-load-more">
+                Scopri altri vulcani attivi o attivi quiescenti in Italia, clicca qui <span class="footer-arrow">&rarr;</span>
+            </a>
+        </div>
+
+    </div>
+
+    <footer class="custom-footer">
+        
+        <div class="footer-brand">
+            <h2>Archivio eruzioni: vulcani attivi Italiani</h2>
+        </div>
+
+        <div class="footer-nav">
+            <h3>Introduzione</h3>
+            <ul class="footer-links">
+                <li><a href="#">Explore</a></li>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">Vulcani</a></li>
+                <li><a href="#">Monitoraggio</a></li>
+                <li><a href="#">Info</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-socials">
+            <h3>Follow Us</h3>
+            <div class="social-icons-container">
+                <a href="#" class="social-icon" aria-label="Facebook">
+                    <i class="fab fa-facebook-f"></i>
+                </a>
+                <a href="#" class="social-icon" aria-label="RSS">
+                    <i class="fas fa-rss"></i>
+                </a>
+                <a href="#" class="social-icon" aria-label="TikTok">
+                    <i class="fab fa-tiktok"></i>
+                </a>
+            </div>
+        </div>
+
+    </footer>
+
+</body>
+</html>
